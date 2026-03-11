@@ -46,8 +46,8 @@ Within paragraphs and list items, Cobble will also recognise:
 * Strong emphases when wrapping text in a double '*' or '_' (e.g. __very important__)
 * Code when wrapping text in single left quotes '`'
 * Links when 
-    * wrapping an address with angle brackets <http://pageseeder.org>
-    * or the markdown like [PageSeeder Open Source](http://pageseeder.org)
+    * wrapping an address with angle brackets `<https://example.org>`
+    * or the markdown like `[Example](https://example.org)`
  
 > **note**: This will probably be expanded to include basic lists in the future and use smarter rules for detecting code.
 
@@ -67,4 +67,6 @@ Cobble supports the following annotations:
 
 Any other annotation is preserved and output as:
 
-`<annotation name="[name immediately after @]" text="[text after @name]"/>`
+```xml
+<annotation name="[name immediately after @]" text="[text after @name]"/>
+```
