@@ -56,13 +56,13 @@ Within paragraphs and list items, Cobble will also recognise:
 Cobble supports the following annotations:
 | @param [name] [description]    | Used to document XSLT functions and templates, XML output as<br> <parameter name="" description=""/> |
 |--------------------------------|--------------------------------|
-| @author [name]                 | The code author:<br> <author name=""/> |
-| @return [description]          | To document what an XSLT template or function returns:<br> <return description=""/>  |
+| @author [name]                 | The code author:<br> `<author name=""/>` |
+| @return [description]          | To document what an XSLT template or function returns:<br> `<return description=""/>`  |
 | @returns [description]         | Same as @return                |
-| @context [xpath] [description?] | To describe the expected context in a match template in XSLT<br> <context select="" description=""/> |
-| @private                       | To describe a template or function as private<br> <visibility is="private"/> |
-| @public                        | To describe a template or function as public<br> <visibility is="public"/> |
-| @see [url] [description?]      | To provide a reference (if there is no description, the description is the same as the URL)<br> <see href="" description=""/> |
+| @context [xpath] [description?] | To describe the expected context in a match template in XSLT<br> `<context select="" description=""/>` |
+| @private                       | To describe a template or function as private<br> `<visibility is="private"/>` |
+| @public                        | To describe a template or function as public<br> `<visibility is="public"/>` |
+| @see [url] [description?]      | To provide a reference (if there is no description, the description is the same as the URL)<br> `<see href="" description=""/>` |
 
 
 Any other annotation is preserved and output as:
